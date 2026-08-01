@@ -1,0 +1,712 @@
+<!DOCTYPE html>
+<html lang="km">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="គេហទំព័រផ្លូវការនៃសាលាបឋមសិក្សាគំរូស្រុក - នាយកសាលា៖ លោក ដៀប វិចិត្រតារា - ផ្តល់ការអប់រំប្រកបដោយគុណភាព សីលធម៌ និងបំណិនជីវិត។">
+  <meta name="keywords" content="សាលាបឋមសិក្សាគំរូស្រុក, ដៀប វិចិត្រតារា, សាលារៀនកម្ពុជា, ការអប់រំបឋម, បាត់ដំបង">
+  <title>សាលាបឋមសិក្សាគំរូស្រុក | Model District Primary School</title>
+  
+  <!-- Favicon -->
+  <link rel="icon" href="assets/images/school_logo.png" type="image/png">
+  
+  <!-- FontAwesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  
+  <!-- Style Sheets -->
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/portal.css">
+</head>
+<body>
+
+  <!-- ==========================================================================
+       ១. Top Announcement Bar
+       ========================================================================== -->
+  <div class="top-bar">
+    <div class="container">
+      <div class="top-info">
+        <span><i class="fas fa-phone-alt"></i> ទំនាក់ទំនង៖ <strong>012 963 008</strong></span>
+        <span><i class="fas fa-envelope"></i> info@komrou-primary.edu.kh</span>
+        <span><i class="fas fa-map-marker-alt"></i> ឃុំគំរូ ស្រុកគំរូ ខេត្តបាត់ដំបង</span>
+      </div>
+      <div class="top-actions">
+        <button id="themeToggleBtn" class="theme-toggle-btn">
+          <i id="themeIcon" class="fas fa-moon"></i> <span id="themeText">Dark Mode</span>
+        </button>
+        <button class="btn btn-secondary" style="padding: 4px 14px; font-size:0.82rem;" id="topLoginBtn" onclick="document.getElementById('loginModal').classList.add('active')">
+          <i class="fas fa-user-lock"></i> ចូលប្រើប្រព័ន្ធ (Portal Login)
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==========================================================================
+       ២. Navigation Header (Sticky Header)
+       ========================================================================== -->
+  <header class="site-header">
+    <div class="container header-container">
+      <a href="#home" class="brand-logo">
+        <img src="assets/images/school_logo.png" alt="Logo សាលាបឋមសិក្សាគំរូស្រុក">
+        <div class="brand-text">
+          <h1>សាលាបឋមសិក្សាគំរូស្រុក</h1>
+          <p>Model District Primary School</p>
+        </div>
+      </a>
+
+      <!-- Navigation Links -->
+      <nav class="nav-menu" id="navMenu">
+        <a href="#home" class="nav-link active">ទំព័រដើម</a>
+        <a href="#about" class="nav-link">អំពីសាលា</a>
+        <a href="#principal" class="nav-link">សារពីនាយក</a>
+        <a href="#news" class="nav-link">ព័ត៌មាន</a>
+        <a href="#curriculum" class="nav-link">កម្មវិធីសិក្សា</a>
+        <a href="#teachers" class="nav-link">គ្រូបង្រៀន</a>
+        <a href="#gallery" class="nav-link">រូបភាព</a>
+        <a href="#admission" class="nav-link">ចុះឈ្មោះ</a>
+        <a href="#contact" class="nav-link">ទំនាក់ទំនង</a>
+      </nav>
+
+      <div class="header-right-actions">
+        <button class="search-trigger-btn" id="searchTriggerBtn" title="ស្វែងរក">
+          <i class="fas fa-search"></i>
+        </button>
+        <button class="btn btn-primary" id="loginTriggerBtn" style="padding:8px 18px; font-size:0.9rem;">
+          <i class="fas fa-sign-in-alt"></i> Portal Login
+        </button>
+        <button class="mobile-toggle-btn" id="mobileToggleBtn">
+          <i class="fas fa-bars"></i>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- ==========================================================================
+       ៣. Hero Banner Section (Auto Image Slider)
+       ========================================================================== -->
+  <section class="hero-section" id="home">
+    <div class="hero-slider">
+      <!-- Slide 1 -->
+      <div class="slide active">
+        <img src="assets/images/hero_banner_1.png" alt="សាលាបឋមសិក្សាគំរូស្រុក" class="slide-bg">
+        <div class="slide-overlay">
+          <div class="container">
+            <div class="hero-content">
+              <span class="hero-badge"><i class="fas fa-graduation-cap"></i> ស្វាគមន៍ឆ្នាំសិក្សា ២០២៦</span>
+              <h2 class="hero-title">សាលាបឋមសិក្សាគំរូស្រុក - បណ្ដុះបណ្ដាលទំពាំងស្នងឫស្សី</h2>
+              <p class="hero-desc">ផ្ដល់នូវការអប់រំប្រកបដោយគុណភាព សីលធម៌ គុណធម៌ និងបំណិនជីវិតសម្រាប់កុមារគ្រប់រូប ដើម្បីកសាងអនាគតដ៏រុងរឿង។</p>
+              <div class="hero-buttons">
+                <a href="#admission" class="btn btn-primary"><i class="fas fa-edit"></i> ចុះឈ្មោះចូលរៀនឥឡូវនេះ</a>
+                <a href="#about" class="btn btn-outline" style="color:#fff; border-color:#fff;"><i class="fas fa-info-circle"></i> អំពីសាលាយើង</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Slide 2 -->
+      <div class="slide">
+        <img src="assets/images/activity_classroom.png" alt="បន្ទប់កុំព្យូទ័រ" class="slide-bg">
+        <div class="slide-overlay">
+          <div class="container">
+            <div class="hero-content">
+              <span class="hero-badge"><i class="fas fa-laptop-code"></i> បច្ចេកវិទ្យាបន្ថែម</span>
+              <h2 class="hero-title">បន្ទប់កុំព្យូទ័រ និងបណ្ណាល័យឌីជីថលទំនើប</h2>
+              <p class="hero-desc">បំពាក់ឧបករណ៍សិក្សាទំនើបៗ និងថ្នាក់កុំព្យូទ័របឋម ដើម្បីឱ្យសិស្សានុសិស្សដើរទាន់សម័យកាលបច្ចេកវិទ្យា។</p>
+              <div class="hero-buttons">
+                <a href="#curriculum" class="btn btn-primary"><i class="fas fa-book"></i> មើលកម្មវិធីសិក្សា</a>
+                <a href="#contact" class="btn btn-outline" style="color:#fff; border-color:#fff;"><i class="fas fa-phone-alt"></i> 012 963 008</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="slider-controls">
+      <button class="slider-btn" id="prevSlide"><i class="fas fa-chevron-left"></i></button>
+      <button class="slider-btn" id="nextSlide"><i class="fas fa-chevron-right"></i></button>
+    </div>
+  </section>
+
+  <!-- Quick Stats Bar -->
+  <div class="quick-stats-bar container">
+    <div class="stats-grid">
+      <div class="stat-card">
+        <div class="stat-icon"><i class="fas fa-users"></i></div>
+        <div class="stat-info">
+          <h3>680+</h3>
+          <p>សិស្សានុសិស្សសរុប</p>
+        </div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-icon"><i class="fas fa-chalkboard-teacher"></i></div>
+        <div class="stat-info">
+          <h3>32</h3>
+          <p>លោកគ្រូ អ្នកគ្រូ</p>
+        </div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-icon"><i class="fas fa-school"></i></div>
+        <div class="stat-info">
+          <h3>24</h3>
+          <p>បន្ទប់សិក្សាទំនើប</p>
+        </div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-icon"><i class="fas fa-trophy"></i></div>
+        <div class="stat-info">
+          <h3>99.2%</h3>
+          <p>អត្រាប្រឡងជាប់</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==========================================================================
+       ៤. Section: អំពីសាលា (About Us)
+       ========================================================================== -->
+  <section class="section" id="about">
+    <div class="container">
+      <div class="grid-2col">
+        <div class="about-img-box">
+          <img src="assets/images/hero_banner_1.png" alt="បរិស្ថានសាលាបឋមសិក្សាគំរូស្រុក">
+          <div class="experience-badge">
+            <h3 style="font-size:1.8rem; margin:0;">30+ ឆ្នាំ</h3>
+            <p style="margin:0; font-size:0.85rem;">បទពិសោធន៍អប់រំ</p>
+          </div>
+        </div>
+        <div class="about-text">
+          <span class="badge badge-blue">ចក្ខុវិស័យ និងបេសកកម្ម</span>
+          <h3 style="margin-top:10px;">សូមស្វាគមន៍មកកាន់ សាលាបឋមសិក្សាគំរូស្រុក</h3>
+          <p>សាលាបឋមសិក្សាគំរូស្រុក ត្រូវបានបង្កើតឡើងដោយមានគោលដៅផ្តល់នូវការអប់រំកម្រិតបឋមសិក្សាប្រកបដោយស្តង់ដារ គុណភាព និងសមធម៌ ដល់កុមារគ្រប់រូបក្នុងសហគមន៍។ យើងខ្ញុំផ្តោតលើការបណ្តុះចំណេះដឹងទូទៅ ភាសា បច្ចេកវិទ្យា ព្រមទាំងការអប់រំកាយ និងសីលធម៌រស់នៅ។</p>
+          
+          <div class="feature-list">
+            <div class="feature-item"><i class="fas fa-check-circle"></i> កម្មវិធីសិក្សាស្តង់ដារក្រសួង</div>
+            <div class="feature-item"><i class="fas fa-check-circle"></i> គ្រូបង្រៀនមានគរុកោសល្យខ្ពស់</div>
+            <div class="feature-item"><i class="fas fa-check-circle"></i> បន្ទប់កុំព្យូទ័រ & បណ្ណាល័យ</div>
+            <div class="feature-item"><i class="fas fa-check-circle"></i> បរិស្ថានសិក្សាស្រស់ស្អាត សុវត្ថិភាព</div>
+          </div>
+          
+          <a href="#admission" class="btn btn-primary"><i class="fas fa-paper-plane"></i> ចុះឈ្មោះចូលរៀន</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================================================
+       ៥. Section: សារពីនាយកសាលា (Principal's Message)
+       ========================================================================== -->
+  <section class="section" id="principal" style="background:var(--primary-light);">
+    <div class="container">
+      <div class="section-title">
+        <h2>សារពីនាយកសាលា</h2>
+        <p>សារស្វាគមន៍ និងទិសដៅអប់រំពីលោកនាយកសាលាបឋមសិក្សាគំរូស្រុក</p>
+      </div>
+
+      <div class="principal-card">
+        <div class="principal-img">
+          <img src="assets/images/principal_photo.png" alt="នាយកសាលា លោក ដៀប វិចិត្រតារា">
+        </div>
+        <div class="principal-details">
+          <div class="quote-mark">“</div>
+          <p class="principal-quote">
+            «ការអប់រំ គឺជាកាតាលីករដ៏មានឥទ្ធិពលបំផុតក្នុងការផ្លាស់ប្តូរជីវិតកុមារ និងសហគមន៍។ នៅសាលាបឋមសិក្សាគំរូស្រុក យើងខ្ញុំមិនត្រឹមតែបង្រៀនអក្សរ និងលេខប៉ុណ្ណោះទេ ប៉ុន្តែយើងបណ្តុះស្មារតីចង់ចេះចង់ដឹង ភាពច្នៃប្រឌិត និងគុណធម៌សីលធម៌ ដើម្បីឱ្យកុមារក្លាយជាពលរដ្ឋល្អ និងជាទំពាំងស្នងឫស្សីដ៏រឹងមាំសម្រាប់ប្រទេសជាតិ។»
+          </p>
+          <div class="principal-meta">
+            <h4>លោក ដៀប វិចិត្រតារា</h4>
+            <p>នាយកសាលាបឋមសិក្សាគំរូស្រុក</p>
+            <p style="font-size:0.85rem; color:var(--primary-blue); margin-top:4px;"><i class="fas fa-phone-alt"></i> 012 963 008 | <i class="fas fa-envelope"></i> vichetdara@komrou.edu.kh</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================================================
+       ៦. Section: ព័ត៌មាន និងសេចក្ដីជូនដំណឹង (News & Announcements)
+       ========================================================================== -->
+  <section class="section" id="news">
+    <div class="container">
+      <div class="section-title">
+        <h2>ព័ត៌មាន និងសេចក្ដីជូនដំណឹង</h2>
+        <p>បច្ចុប្បន្នភាព ព្រឹត្តិការណ៍ និងការប្រកាសផ្លូវការរបស់សាលារៀន</p>
+      </div>
+
+      <div class="news-grid">
+        <!-- News Item 1 -->
+        <div class="news-card">
+          <div class="news-thumb">
+            <img src="assets/images/activity_classroom.png" alt="ពិធីបើកបវេសនកាល">
+            <span class="news-category">ព្រឹត្តិការណ៍</span>
+          </div>
+          <div class="news-body">
+            <div class="news-date"><i class="far fa-calendar-alt"></i> ១៥ សីហា ២០២៦</div>
+            <h3 class="news-title">ពិធីបើកបវេសនកាលឆ្នាំសិក្សាថ្មី ២០២៦-២០២៧</h3>
+            <p class="news-excerpt">សាលាបឋមសិក្សាគំរូស្រុកបានរៀបចំពិធីបើកបវេសនកាលឆ្នាំសិក្សាថ្មី ក្រោមអធិបតីភាពលោកនាយក ដៀប វិចិត្រតារា និងមានការចូលរួមពីអាណាព្យាបាលសិស្សយ៉ាងច្រើនកុះករ។</p>
+            <a href="#" class="read-more-link" onclick="alert('សេចក្តីលម្អិតព័ត៌មានបើកបវេសនកាល...'); return false;">អានបន្ថែម <i class="fas fa-arrow-right"></i></a>
+          </div>
+        </div>
+
+        <!-- News Item 2 -->
+        <div class="news-card">
+          <div class="news-thumb">
+            <img src="assets/images/hero_banner_1.png" alt="ប្រឡងសិស្សពូកែ">
+            <span class="news-category">ការសិក្សា</span>
+          </div>
+          <div class="news-body">
+            <div class="news-date"><i class="far fa-calendar-alt"></i> ១០ សីហា ២០២៦</div>
+            <h3 class="news-title">ការប្រឡងជ្រើសរើសសិស្សពូកែផ្នែកអក្សរសាស្ត្រខ្មែរ និងគណិតវិទ្យា</h3>
+            <p class="news-excerpt">ការប្រឡងប្រជែងសមត្ថភាពសិស្សថ្នាក់ទី៤ ដល់ទី៦ ដើម្បីជ្រើសរើសតំណាងសិស្សពូកែប្រចាំស្រុក និងទទួលប័ណ្ណសរសើរពីសាលា។</p>
+            <a href="#" class="read-more-link" onclick="alert('សេចក្តីលម្អិតការប្រឡងសិស្សពូកែ...'); return false;">អានបន្ថែម <i class="fas fa-arrow-right"></i></a>
+          </div>
+        </div>
+
+        <!-- News Item 3 -->
+        <div class="news-card">
+          <div class="news-thumb">
+            <img src="assets/images/hero_banner_1.png" alt="សកម្មភាពបរិស្ថាន">
+            <span class="news-category">បរិស្ថាន</span>
+          </div>
+          <div class="news-body">
+            <div class="news-date"><i class="far fa-calendar-alt"></i> ០៥ សីហា ២០២៦</div>
+            <h3 class="news-title">សកម្មភាពដាំដើមឈើ និងសម្អាតបរិស្ថានសាលារៀន</h3>
+            <p class="news-excerpt">លោកគ្រូ អ្នកគ្រូ និងសិស្សានុសិស្សបានរួមគ្នាតាក់តែងសួនច្បារ និងដាំដើមឈើដើម្បីបង្កើតបរិស្ថានបៃតង ស្រស់បំព្រងក្នុងសាលារៀន។</p>
+            <a href="#" class="read-more-link" onclick="alert('សេចក្តីលម្អិតសកម្មភាពបរិស្ថាន...'); return false;">អានបន្ថែម <i class="fas fa-arrow-right"></i></a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================================================
+       ៧. Section: កម្មវិធីសិក្សា (Curriculum / Academic Programs)
+       ========================================================================== -->
+  <section class="section" id="curriculum" style="background:var(--bg-card);">
+    <div class="container">
+      <div class="section-title">
+        <h2>កម្មវិធីសិក្សា</h2>
+        <p>កម្មវិធីសិក្សាគ្រប់ជ្រុងជ្រោយ ស្របតាមកម្រិតសមត្ថភាព និងការអភិវឌ្ឍរបស់កុមារ</p>
+      </div>
+
+      <div class="curriculum-grid">
+        <div class="curriculum-card">
+          <div class="curriculum-icon"><i class="fas fa-book-open"></i></div>
+          <h3>ថ្នាក់បឋមសិក្សា (ទី១-ទី៦)</h3>
+          <p>រៀនសូត្រតាមកម្មវិធីសិក្សាមូលដ្ឋានរបស់ក្រសួងអប់រំ យុវជន និងកីឡា លើមុខវិជ្ជា ភាសាខ្មែរ គណិតវិទ្យា វិទ្យាសាស្ត្រ និងសិក្សាសង្គម។</p>
+        </div>
+
+        <div class="curriculum-card">
+          <div class="curriculum-icon"><i class="fas fa-laptop-code"></i></div>
+          <h3>ថ្នាក់កុំព្យូទ័រ & ឌីជីថល</h3>
+          <p>បណ្តុះបណ្តាលការប្រើប្រាស់កុំព្យូទ័របឋម ការវាយអត្ថបទខ្មែរ/អង់គ្លេស និងការប្រើប្រាស់អ៊ីនធឺណិតប្រកបដោយសុវត្ថិភាព។</p>
+        </div>
+
+        <div class="curriculum-card">
+          <div class="curriculum-icon"><i class="fas fa-language"></i></div>
+          <h3>ភាសាអង់គ្លេសបឋម</h3>
+          <p>ពង្រឹងសមត្ថភាពទំនាក់ទំនងភាសាអង់គ្លេសកម្រិតដំបូង (Listening, Speaking, Reading & Writing) ជាមួយវិធីសាស្ត្រសប្បាយៗ។</p>
+        </div>
+
+        <div class="curriculum-card">
+          <div class="curriculum-icon"><i class="fas fa-palette"></i></div>
+          <h3>សិល្បៈ កីឡា & បំណិន</h3>
+          <p>ការគូររូប របាំប្រពៃណី ការលេងកីឡាបាល់ទាត់ បាល់ទះ និងការអប់រំកាយ ដើម្បីសុខភាពមាំមួន និងស្មារតីសាមគ្គីភាព។</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================================================
+       ៨. Section: បុគ្គលិក និងគ្រូបង្រៀន (Staff & Teachers)
+       ========================================================================== -->
+  <section class="section" id="teachers">
+    <div class="container">
+      <div class="section-title">
+        <h2>គណៈគ្រប់គ្រង និងគ្រូបង្រៀន</h2>
+        <p>លោកគ្រូ អ្នកគ្រូ មានគរុកោសល្យ ជំនាញ និងបទពិសោធន៍ខ្ពស់ក្នុងការបង្រៀន</p>
+      </div>
+
+      <div class="news-grid">
+        <div class="news-card" style="text-align:center;">
+          <div class="news-thumb" style="height:240px;">
+            <img src="assets/images/principal_photo.png" alt="ដៀប វិចិត្រតារា">
+          </div>
+          <div class="news-body">
+            <h3 class="news-title">លោក ដៀប វិចិត្រតារា</h3>
+            <p class="news-excerpt" style="color:var(--primary-blue); font-weight:600;">នាយកសាលា</p>
+            <p style="font-size:0.85rem; color:var(--text-muted);"><i class="fas fa-phone-alt"></i> 012 963 008</p>
+          </div>
+        </div>
+
+        <div class="news-card" style="text-align:center;">
+          <div class="news-thumb" style="height:240px;">
+            <img src="assets/images/principal_photo.png" alt="សុខ ចាន់ថន">
+          </div>
+          <div class="news-body">
+            <h3 class="news-title">អ្នកគ្រូ សុខ ចាន់ថន</h3>
+            <p class="news-excerpt" style="color:var(--primary-blue); font-weight:600;">គ្រូបន្ទុកថ្នាក់ទី៦ ក</p>
+            <p style="font-size:0.85rem; color:var(--text-muted);"><i class="fas fa-phone-alt"></i> 012 111 222</p>
+          </div>
+        </div>
+
+        <div class="news-card" style="text-align:center;">
+          <div class="news-thumb" style="height:240px;">
+            <img src="assets/images/principal_photo.png" alt="គង់ សុភ័ក្រ">
+          </div>
+          <div class="news-body">
+            <h3 class="news-title">លោកគ្រូ គង់ សុភ័ក្រ</h3>
+            <p class="news-excerpt" style="color:var(--primary-blue); font-weight:600;">គ្រូបង្រៀនគណិតវិទ្យា</p>
+            <p style="font-size:0.85rem; color:var(--text-muted);"><i class="fas fa-phone-alt"></i> 017 333 444</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================================================
+       ៩. Section: វិចិត្រសាលរូបភាព (Photo Gallery)
+       ========================================================================== -->
+  <section class="section" id="gallery" style="background:var(--primary-light);">
+    <div class="container">
+      <div class="section-title">
+        <h2>វិចិត្រសាលរូបភាព</h2>
+        <p>រូបភាពសកម្មភាពសិក្សា កីឡា និងសិល្បៈរបស់សិស្សានុសិស្ស</p>
+      </div>
+
+      <div class="gallery-filter">
+        <button class="filter-btn active" data-filter="all">ទាំងអស់</button>
+        <button class="filter-btn" data-filter="campus">បរិស្ថានសាលា</button>
+        <button class="filter-btn" data-filter="study">សកម្មភាពសិក្សា</button>
+        <button class="filter-btn" data-filter="sports">កីឡា & សិល្បៈ</button>
+      </div>
+
+      <div class="gallery-grid">
+        <div class="gallery-item" data-category="study">
+          <img src="assets/images/activity_classroom.png" alt="រៀនកុំព្យូទ័រ">
+          <div class="gallery-overlay">
+            <h4>ថ្នាក់រៀនកុំព្យូទ័រ</h4>
+            <p>សិស្សរៀនបច្ចេកវិទ្យាឌីជីថល</p>
+          </div>
+        </div>
+
+        <div class="gallery-item" data-category="campus">
+          <img src="assets/images/hero_banner_1.png" alt="អគារសាលា">
+          <div class="gallery-overlay">
+            <h4>អគារសិក្សាទំនើប</h4>
+            <p>បរិស្ថានបៃតង ស្រស់ស្អាត</p>
+          </div>
+        </div>
+
+        <div class="gallery-item" data-category="study">
+          <img src="assets/images/principal_photo.png" alt="នាយកសាលា">
+          <div class="gallery-overlay">
+            <h4>លោកនាយក ដៀប វិចិត្រតារា</h4>
+            <p>នាយកសាលាបឋមសិក្សាគំរូស្រុក</p>
+          </div>
+        </div>
+
+        <div class="gallery-item" data-category="sports">
+          <img src="assets/images/activity_classroom.png" alt="សកម្មភាពកីឡា">
+          <div class="gallery-overlay">
+            <h4>សកម្មភាពអប់រំកាយ</h4>
+            <p>កីឡាបាល់ទាត់ និងកីឡាកុមារ</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Testimonials Section -->
+  <section class="section">
+    <div class="container">
+      <div class="section-title">
+        <h2>មតិយោបល់ពីអាណាព្យាបាលសិស្ស</h2>
+        <p>សេចក្តីទុកចិត្ត និងការវាយតម្លៃខ្ពស់ពីសំណាក់មាតាបិតាសិស្ស</p>
+      </div>
+
+      <div class="testimonials-grid">
+        <div class="testimonial-card">
+          <div class="stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+          <p>«ខ្ញុំសប្បាយចិត្តណាស់ដែលបានបញ្ជូនកូនមកសិក្សានៅសាលាបឋមសិក្សាគំរូស្រុក។ លោកគ្រូអ្នកគ្រូមានការយកចិត្តទុកដាក់ខ្ពស់ ហើយកូនខ្ញុំមានការវិវឌ្ឍខ្លាំងទាំងផ្នែកចំណេះដឹង និងសីលធម៌។»</p>
+          <div class="author-info">
+            <div class="author-avatar">សវ</div>
+            <div class="author-details">
+              <h4>លោក សុខ វិបុល</h4>
+              <span>អាណាព្យាបាលសិស្ស ថ្នាក់ទី៦ ក</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="testimonial-card">
+          <div class="stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+          <p>«សាលារៀនមានបន្ទប់កុំព្យូទ័រ និងបណ្ណាល័យល្អខ្លាំង។ លោកនាយក ដៀប វិចិត្រតារា ដឹកនាំសាលារៀនបានយ៉ាងល្អប្រសើរ និងមានវិន័យស្អាតបាត។»</p>
+          <div class="author-info">
+            <div class="author-avatar">លស</div>
+            <div class="author-details">
+              <h4>លោកស្រី លី សុខាត</h4>
+              <span>អាណាព្យាបាលសិស្ស ថ្នាក់ទី៥ ខ</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================================================
+       ១០. Section: ការចុះឈ្មោះចូលរៀន (Student Admission)
+       ========================================================================== -->
+  <section class="section" id="admission" style="background:var(--primary-light);">
+    <div class="container">
+      <div class="section-title">
+        <h2>ទម្រង់ចុះឈ្មោះចូលរៀនអនឡាញ</h2>
+        <p>សូមបំពេញព័ត៌មានខាងក្រោមដើម្បីចុះឈ្មោះកូនៗរបស់លោកអ្នកចូលរៀន</p>
+      </div>
+
+      <div class="modal-card" style="max-width:700px; margin:0 auto;">
+        <form id="admissionForm">
+          <div class="grid-2col" style="gap:15px; margin-bottom:15px;">
+            <div class="form-group">
+              <label>ឈ្មោះសិស្ស (ជាភាសាខ្មែរ) *</label>
+              <input type="text" id="admStudentName" class="form-control" required placeholder="ឧ. សុខ វិឆៃ">
+            </div>
+            <div class="form-group">
+              <label>ភេទ *</label>
+              <select id="admGender" class="form-control" required>
+                <option value="ប្រុស">ប្រុស</option>
+                <option value="ស្រី">ស្រី</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="grid-2col" style="gap:15px; margin-bottom:15px;">
+            <div class="form-group">
+              <label>ថ្ងៃ ខែ ឆ្នាំកំណើត *</label>
+              <input type="date" class="form-control" required>
+            </div>
+            <div class="form-group">
+              <label>ជ្រើសរើសថ្នាក់សិក្សា *</label>
+              <select id="admGrade" class="form-control" required>
+                <option value="ថ្នាក់ទី១">ថ្នាក់ទី១</option>
+                <option value="ថ្នាក់ទី២">ថ្នាក់ទី២</option>
+                <option value="ថ្នាក់ទី៣">ថ្នាក់ទី៣</option>
+                <option value="ថ្នាក់ទី៤">ថ្នាក់ទី៤</option>
+                <option value="ថ្នាក់ទី៥">ថ្នាក់ទី៥</option>
+                <option value="ថ្នាក់ទី៦">ថ្នាក់ទី៦</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="grid-2col" style="gap:15px; margin-bottom:15px;">
+            <div class="form-group">
+              <label>ឈ្មោះអាណាព្យាបាល *</label>
+              <input type="text" class="form-control" required placeholder="ឧ. សុខ វិបុល">
+            </div>
+            <div class="form-group">
+              <label>លេខទូរស័ព្ទទំនាក់ទំនង *</label>
+              <input type="tel" class="form-control" required placeholder="ឧ. 012 963 008">
+            </div>
+          </div>
+
+          <button type="submit" class="btn btn-primary" style="width:100%;"><i class="fas fa-paper-plane"></i> បញ្ជូនពាក្យចុះឈ្មោះ</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================================================
+       ១១. Section: ទំនាក់ទំនង & Google Maps
+       ========================================================================== -->
+  <section class="section" id="contact">
+    <div class="container">
+      <div class="section-title">
+        <h2>ទំនាក់ទំនង និងទីតាំងសាលា</h2>
+        <p>លេខទូរស័ព្ទទំនាក់ទំនង៖ 012 963 008 | អ៊ីមែល៖ info@komrou-primary.edu.kh</p>
+      </div>
+
+      <div class="contact-wrapper">
+        <form class="contact-form" id="schoolContactForm">
+          <h3>ផ្ញើសារមកកាន់សាលារៀន</h3>
+          <div class="form-group">
+            <label>ឈ្មោះរបស់អ្នក *</label>
+            <input type="text" id="contactName" class="form-control" required placeholder="បញ្ចូលឈ្មោះ...">
+          </div>
+          <div class="form-group">
+            <label>លេខទូរស័ព្ទ *</label>
+            <input type="tel" id="contactPhone" class="form-control" required placeholder="012 963 008">
+          </div>
+          <div class="form-group">
+            <label>សារ/សំណួរ *</label>
+            <textarea id="contactMessage" class="form-control" required placeholder="សរសេរសារនៅទីនេះ..."></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary"><i class="fas fa-paper-plane"></i> ផ្ញើសារឥឡូវនេះ</button>
+        </form>
+
+        <div class="contact-info-side">
+          <div class="info-cards">
+            <div class="info-item">
+              <div class="info-icon"><i class="fas fa-user-shield"></i></div>
+              <div class="info-text">
+                <h4>លោកនាយកសាលា</h4>
+                <p>លោក ដៀប វិចិត្រតារា</p>
+              </div>
+            </div>
+            <div class="info-item">
+              <div class="info-icon"><i class="fas fa-phone-alt"></i></div>
+              <div class="info-text">
+                <h4>លេខទូរស័ព្ទទំនាក់ទំនង</h4>
+                <p><strong>012 963 008</strong></p>
+              </div>
+            </div>
+            <div class="info-item">
+              <div class="info-icon"><i class="fas fa-map-marker-alt"></i></div>
+              <div class="info-text">
+                <h4>អាសយដ្ឋាន</h4>
+                <p>ផ្លូវជាតិលេខ ៥ ឃុំគំរូ ស្រុកគំរូ ខេត្តបាត់ដំបង</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Embedded Google Maps -->
+          <div class="map-container">
+            <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d124673.87635677464!2d103.11899125!3d13.09572915!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3105763b65555555%3A0x123456789abcdef!2sBattambang%2C%20Cambodia!5e0!3m2!1sen!2skh!4v1700000000000!5m2!1sen!2skh" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================================================
+       ១២. Dynamic Portal Management Section (Hidden by default, shown on Login)
+       ========================================================================== -->
+  <section id="portalSection" style="display:none;" class="section">
+    <div class="container">
+      <div class="section-title" style="margin-bottom:20px;">
+        <h2>ប្រព័ន្ធគ្រប់គ្រងសាលារៀន (School Portal Dashboard)</h2>
+        <p>ចូលប្រើប្រព័ន្ធគ្រប់គ្រងវត្តមាន ពិន្ទុ កាលវិភាគ បណ្ណាល័យ និងការបង់ថ្លៃសិក្សា</p>
+      </div>
+
+      <div class="portal-container" style="border-radius:var(--radius-lg); overflow:hidden; box-shadow:var(--shadow-lg);">
+        <aside class="portal-sidebar" id="portalSidebar">
+          <!-- Dynamic Sidebar populated by portal.js -->
+        </aside>
+        <main class="portal-main" id="portalMain">
+          <!-- Dynamic Content populated by portal.js -->
+        </main>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================================================
+       ១៣. Modals: Search & Login
+       ========================================================================== -->
+  <!-- Search Modal -->
+  <div class="modal-backdrop" id="searchModal">
+    <div class="modal-card">
+      <button class="close-modal-btn" id="closeSearchModal">&times;</button>
+      <h3 style="color:var(--primary-blue); margin-bottom:15px;"><i class="fas fa-search"></i> ស្វែងរកព័ត៌មានក្នុងគេហទំព័រ</h3>
+      <input type="text" id="globalSearchInput" class="form-control" placeholder="វាយបញ្ចូលពាក្យគន្លឹះ (ឧ. នាយក, ពិន្ទុ, កុំព្យូទ័រ, ថ្នាក់ទី៦)...">
+      <div id="searchResults" style="margin-top:20px; max-height:300px; overflow-y:auto;">
+        <p style="color:var(--text-muted); text-align:center; padding:15px;">សូមវាយបញ្ចូលពាក្យគន្លឹះដើម្បីស្វែងរក...</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Authentication Login Modal -->
+  <div class="modal-backdrop" id="loginModal">
+    <div class="modal-card" style="max-width:450px;">
+      <button class="close-modal-btn" id="closeLoginModal">&times;</button>
+      <div style="text-align:center; margin-bottom:20px;">
+        <img src="assets/images/school_logo.png" alt="Logo" style="width:64px; margin:0 auto 10px;">
+        <h3 style="color:var(--primary-blue);">ចូលប្រើប្រព័ន្ធគ្រប់គ្រងសាលា</h3>
+        <p style="font-size:0.88rem; color:var(--text-muted);">សូមជ្រើសរើសតួនាទី និងវាយបញ្ចូលគណនី</p>
+      </div>
+
+      <form id="schoolLoginForm">
+        <div class="form-group">
+          <label>ជ្រើសរើសតួនាទី (Role) *</label>
+          <select id="loginRoleSelect" class="form-control" required>
+            <option value="admin">Admin (អ្នកគ្រប់គ្រងប្រព័ន្ធ)</option>
+            <option value="teacher">Teacher (លោកគ្រូ/អ្នកគ្រូ)</option>
+            <option value="student">Student (សិស្សានុសិស្ស)</option>
+            <option value="parent">Parent (អាណាព្យាបាល)</option>
+          </select>
+        </div>
+
+        <div class="form-group">
+          <label>ឈ្មោះគណនី (Username / ID) *</label>
+          <input type="text" id="loginUsername" class="form-control" required placeholder="ឧ. admin / teacher / student">
+        </div>
+
+        <div class="form-group">
+          <label>ពាក្យសម្ងាត់ (Password) *</label>
+          <input type="password" id="loginPassword" class="form-control" required value="123456">
+        </div>
+
+        <button type="submit" class="btn btn-primary" style="width:100%; margin-top:10px;"><i class="fas fa-lock"></i> ចូលប្រើប្រព័ន្ធ</button>
+
+        <div style="margin-top:15px; font-size:0.8rem; color:var(--text-muted); text-align:center;">
+          <p>💡 គណនីសាកល្បង៖ Admin: <strong>admin</strong> | Teacher: <strong>teacher</strong> | Student: <strong>student</strong> | Parent: <strong>parent</strong> (Password: 123456)</p>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- ==========================================================================
+       ១៤. Site Footer
+       ========================================================================== -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-col">
+          <div style="display:flex; align-items:center; gap:10px;">
+            <img src="assets/images/school_logo.png" alt="Logo" style="width:45px; background:#fff; border-radius:50%; padding:2px;">
+            <h4 style="margin:0; border:none; padding:0;">សាលាបឋមសិក្សាគំរូស្រុក</h4>
+          </div>
+          <p class="footer-desc">
+            សាលាបឋមសិក្សាគំរូស្រុក ដឹកនាំដោយលោកនាយក <strong>ដៀប វិចិត្រតារា</strong> ប្តេជ្ញាផ្តល់នូវការអប់រំកម្រិតបឋមសិក្សាប្រកបដោយគុណភាព សីលធម៌ និងបំណិនជីវិត។
+          </p>
+        </div>
+
+        <div class="footer-col">
+          <h4>តំណភ្ជាប់លឿន</h4>
+          <ul class="footer-links">
+            <li><a href="#home">ទំព័រដើម</a></li>
+            <li><a href="#about">អំពីសាលា</a></li>
+            <li><a href="#principal">សារពីនាយក</a></li>
+            <li><a href="#news">ព័ត៌មាន & សេចក្តីជូនដំណឹង</a></li>
+            <li><a href="#curriculum">កម្មវិធីសិក្សា</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>ប្រព័ន្ធគ្រប់គ្រង</h4>
+          <ul class="footer-links">
+            <li><a href="#" onclick="switchPortalRole('admin'); return false;">Admin Dashboard</a></li>
+            <li><a href="#" onclick="switchPortalRole('teacher'); return false;">Teacher Portal</a></li>
+            <li><a href="#" onclick="switchPortalRole('student'); return false;">Student Gradebook</a></li>
+            <li><a href="#" onclick="switchPortalRole('parent'); return false;">Parent Portal</a></li>
+            <li><a href="#admission">ចុះឈ្មោះចូលរៀន</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>ព័ត៌មានទំនាក់ទំនង</h4>
+          <p style="margin-bottom:8px;"><i class="fas fa-phone-alt" style="color:var(--accent-sky);"></i> ទូរស័ព្ទ៖ <strong>012 963 008</strong></p>
+          <p style="margin-bottom:8px;"><i class="fas fa-envelope" style="color:var(--accent-sky);"></i> អ៊ីមែល៖ info@komrou-primary.edu.kh</p>
+          <p style="margin-bottom:8px;"><i class="fas fa-map-marker-alt" style="color:var(--accent-sky);"></i> អាសយដ្ឋាន៖ ឃុំគំរូ ស្រុកគំរូ ខេត្តបាត់ដំបង</p>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>© ២០២៦ សាលាបឋមសិក្សាគំរូស្រុក | រក្សាសិទ្ធិគ្រប់យ៉ាងដោយ នាយកសាលា លោក ដៀប វិចិត្រតារា</p>
+        <p>ទូរស័ព្ទទំនាក់ទំនង៖ <strong>012 963 008</strong></p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Scripts -->
+  <script src="js/mockData.js"></script>
+  <script src="js/app.js"></script>
+  <script src="js/portal.js"></script>
+</body>
+</html>
